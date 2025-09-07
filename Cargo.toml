@@ -1,0 +1,23 @@
+[package]
+name = "widest-line"
+version = "0.1.0"
+edition = "2021"
+authors = ["Dr. Sabry <dr.sabry1997@gmail.com>"]
+description = "Find the widest line in a string with proper Unicode and ANSI escape code support"
+readme = "README.md"
+homepage = "https://github.com/sabry-awad97/widest-line"
+repository = "https://github.com/sabry-awad97/widest-line"
+license = "MIT OR Apache-2.0"
+keywords = ["string", "width", "unicode", "ansi", "terminal"]
+categories = ["text-processing", "command-line-utilities"]
+exclude = ["target/", ".git/"]
+
+[dependencies]
+string-width = "0.1.0"
+
+[dev-dependencies]
+rstest = "0.26.1"
+clap = { version = "4.5.47", features = ["derive"] }
+colored = "3.0.0"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.143"
